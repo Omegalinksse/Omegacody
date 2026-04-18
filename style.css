@@ -1,0 +1,88 @@
+body{
+    background-image: url('codeBloom.JPG');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.logo img{
+    width: 120px;
+    height: auto;
+    margin-top: 5px;
+}
+.container{
+    background-color: #ff155460;
+    margin: 15px auto;
+    padding: 2px 28px 25px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    /* Default for Mobile (Small screens) */
+  width: 65%;
+  margin: 0 auto; /* Centers the element */
+}
+
+/* For Desktop (Screens wider than 768px) */
+@media (min-width: 768px) {
+  .container {
+    width: 25%;
+  }
+
+
+
+    
+}
+.container h4{
+    text-align: center;
+    color: #ffffff;
+    margin-top: 20px;
+    margin-bottom: 0px;
+    font-weight: border;
+    
+    
+}
+.identity{
+    margin-top: 25px;
+    
+}
+.identity label{
+    color: #ffffff;
+    
+}
+.identity input{
+    border: none;
+    width: 15rem;
+    height: 1.7rem;
+    background-image: linear-gradient(to right, #ff40d2,#ffdc00);
+    color: white;
+}
+.pwd label{
+    color: #ffffff;
+}
+.pwd input{
+    border: none;
+    width: 15rem;
+    height: 1.7rem;
+    background-image: linear-gradient(to left, #ff40d2,#ffdc00);
+    color: white;
+}
+.forget{
+    text-align: right;
+    font-size: 14px;
+}
+.btn{
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    width: 15rem;
+    height: 2.5rem;
+    font-weight: bolder;
+    margin-bottom: 60px;
+    
+}
